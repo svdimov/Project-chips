@@ -1,0 +1,14 @@
+# === Virtual Environments (Скрива и двете ти среди) ===
+.venv/
+venv/
+
+# === Testing cache ===
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# === IDE settings ===
+.idea/
+
+# === Package info ===
+*.egg-info/
